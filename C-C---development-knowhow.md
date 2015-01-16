@@ -4,11 +4,11 @@
 `$ git submodule update --init`
 
 ## Install protobuf (manual for now)
-`$ cd third_party/protobuf`
-`$ ./autogen.sh`
-`$ configure`
-`$ make`
-`$ sudo make install`
+    $ cd third_party/protobuf
+    $ ./autogen.sh
+    $ configure
+    $ make
+    $ sudo make install
 
 # Build and run tests
-`tools/run_tests/run_tests.py -c dbg`
+`$ ./tools/run_tests/run_tests.py -c dbg`
