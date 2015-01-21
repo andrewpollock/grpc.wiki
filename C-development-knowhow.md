@@ -10,8 +10,8 @@
     $ make
     $ sudo make install
 
-## Install gtest
-`$ apt-get install libgtest-dev`
+## Install gtest and gflags
+`$ apt-get install libgflags-dev libgtest-dev`
 
 # Build and run tests
 `$ ./tools/run_tests/run_tests.py -c dbg`
