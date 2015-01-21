@@ -10,8 +10,8 @@
     $ make
     $ sudo make install
 
-## Install gtest and gflags
-`$ apt-get install libgflags-dev libgtest-dev`
+## Install needed ubuntu packages
+`$ apt-get install libgflags-dev libgtest-dev php5-dev`
 
 # Build and run tests
 `$ ./tools/run_tests/run_tests.py -c dbg`
