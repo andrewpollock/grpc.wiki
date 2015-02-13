@@ -13,9 +13,6 @@
     $ make
     $ sudo make install
 
-## Install needed ubuntu packages
-`$ apt-get install libgflags-dev libgtest-dev php5-dev npm node-gyp`
-
 Add a symlink from nodejs to node
 
 # Build and run tests
