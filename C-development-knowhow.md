@@ -16,4 +16,4 @@
 Add a symlink from nodejs to node
 
 # Build and run tests
-`$ ./tools/run_tests/run_tests.py -c dbg -l c++`
+`$ ./tools/run_tests/run_tests.py -c opt -l c++`
