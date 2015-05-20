@@ -17,3 +17,9 @@ Add a symlink from nodejs to node
 
 # Build and run tests
 `$ ./tools/run_tests/run_tests.py -c opt -l c++`
+
+# Build and run tests from several languages
+`$ ./tools/run_tests/run_tests.py -c opt -l c c++ node python ruby csharp`
+
+# Build and run tests many times
+`$ ./tools/run_tests/run_tests.py -c opt -l python -n 100`
