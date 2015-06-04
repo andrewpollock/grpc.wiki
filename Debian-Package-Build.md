@@ -3,6 +3,7 @@
 ## Prerequisites
 
 `sudo apt-get install cowbuilder gitpkg git`
+
 `git config gitpkg.create-fake-orig 'true'`
 
 ### Prepare cowbuilder
