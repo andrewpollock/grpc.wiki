@@ -21,3 +21,15 @@
 ## Build package
 
 `sudo cowbuilder --build ../deb-packages/grpc/grpc_0.6.0-1.dsc`
+
+### Check package
+
+`lintian /var/cache/pbuilder/result/grpc_0.6.0-1_amd64.changes`
+
+### Sign package
+
+`debsign /var/cache/pbuilder/result/grpc_0.6.0-1_amd64.changes`
+
+### Upload package to Debian
+
+`debrelease /var/cache/pbuilder/result/grpc_0.6.0-1_amd64.changes`
