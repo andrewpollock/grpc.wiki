@@ -20,7 +20,7 @@
 
 ## Build package
 
-`sudo cowbuilder --build ../deb-packages/grpc/grpc_0.6.0-1.dsc`
+`sudo cowbuilder --basepath /var/cache/pbuilder/base-unstable.cow --build ../deb-packages/grpc/grpc_0.6.0-1.dsc`
 
 ### Check package
 
