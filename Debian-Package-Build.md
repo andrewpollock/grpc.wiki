@@ -20,16 +20,18 @@
 
 ## Build package
 
-`sudo cowbuilder --build ../deb-packages/grpc/grpc_0.6.0-1.dsc --basepath /var/cache/pbuilder/base-unstable.cow`
+`version=$(dpkg-parsechangelog -S Version)`
+
+`sudo cowbuilder --build ../deb-packages/grpc/grpc_${version}.dsc --basepath /var/cache/pbuilder/base-unstable.cow`
 
 ### Check package
 
-`lintian /var/cache/pbuilder/result/grpc_0.6.0-1_amd64.changes`
+`lintian /var/cache/pbuilder/result/grpc_${version}_amd64.changes`
 
 ### Sign package
 
-`debsign /var/cache/pbuilder/result/grpc_0.6.0-1_amd64.changes`
+`debsign /var/cache/pbuilder/result/grpc_${version}_amd64.changes`
 
 ### Upload package to Debian
 
-`debrelease /var/cache/pbuilder/result/grpc_0.6.0-1_amd64.changes`
+`debrelease /var/cache/pbuilder/result/grpc_${version}_amd64.changes`
