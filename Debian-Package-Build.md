@@ -2,7 +2,7 @@
 
 ## Prerequisites
 
-`sudo apt-get install cowbuilder gitpkg git`
+`sudo apt-get install cowbuilder gitpkg git dupload`
 
 `git config gitpkg.create-fake-orig 'true'`
 
@@ -37,4 +37,4 @@ sudo cowbuilder DEB_BUILD_OPTIONS=nocheck --build \
 
 ### Upload package to Debian
 
-`debrelease /var/cache/pbuilder/result/grpc_${version}_amd64.changes`
+`dupload /var/cache/pbuilder/result/grpc_${version}_amd64.changes`
