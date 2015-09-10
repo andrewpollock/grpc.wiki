@@ -19,10 +19,12 @@
 `gitpkg debian/sid`
 
 ## Build package
+~~~
+version=$(dpkg-parsechangelog -S Version)
 
-`version=$(dpkg-parsechangelog -S Version)`
-
-`sudo cowbuilder --build ../deb-packages/grpc/grpc_${version}.dsc --basepath /var/cache/pbuilder/base-unstable.cow`
+sudo cowbuilder DEB_BUILD_OPTIONS=nocheck --build ../deb-packages/grpc/grpc_${version}.dsc \
+--basepath /var/cache/pbuilder/base-unstable.cow
+~~~
 
 ### Check package
 
