@@ -11,15 +11,17 @@
 `sudo cowbuilder --create --basepath /var/cache/pbuilder/base-unstable.cow`
 
 ## Checkout source
+~~~
+git clone https://github.com/grpc/grpc.git
 
-`git clone https://github.com/andrewpollock/grpc.git`
+cd grpc
 
-`cd grpc`
-
-`gitpkg debian/sid`
+gitpkg debian/sid
 
 ## Build package
 ~~~
+git checkout debian/sid
+
 version=$(dpkg-parsechangelog -S Version)
 
 sudo cowbuilder DEB_BUILD_OPTIONS=nocheck --build \
