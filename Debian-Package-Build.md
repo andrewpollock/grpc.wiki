@@ -22,7 +22,8 @@
 ~~~
 version=$(dpkg-parsechangelog -S Version)
 
-sudo cowbuilder DEB_BUILD_OPTIONS=nocheck --build ../deb-packages/grpc/grpc_${version}.dsc \
+sudo cowbuilder DEB_BUILD_OPTIONS=nocheck --build \
+../deb-packages/grpc/grpc_${version}.dsc \
 --basepath /var/cache/pbuilder/base-unstable.cow
 ~~~
 
