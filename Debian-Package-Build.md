@@ -1,11 +1,11 @@
 # Package build instructions for Debian unstable
 
 ## Prerequisites
+~~~
+sudo apt-get install cowbuilder gitpkg git dupload
 
-`sudo apt-get install cowbuilder gitpkg git dupload`
-
-`git config gitpkg.create-fake-orig 'true'`
-
+git config gitpkg.create-fake-orig 'true'
+~~~
 ### Prepare cowbuilder
 
 `sudo cowbuilder --create --basepath /var/cache/pbuilder/base-unstable.cow`
