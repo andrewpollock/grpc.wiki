@@ -37,4 +37,4 @@ sudo cowbuilder DEB_BUILD_OPTIONS=nocheck --build \
 
 ### Upload package to Debian
 
-`dupload /var/cache/pbuilder/result/grpc_${version}_amd64.changes`
+`dupload --to anonymous-ftp-master /var/cache/pbuilder/result/grpc_${version}_amd64.changes`
