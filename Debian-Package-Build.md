@@ -1,4 +1,10 @@
-# Package build instructions for Debian unstable
+# Package build instructions for Debian
+
+First (very important), figure out which distribution you're targeting:
+* [[unstable|]]
+* [[stable|]]
+
+# For Debian unstable
 
 ## Prerequisites
 ~~~
@@ -44,7 +50,7 @@ FTP_PASSIVE=1 dupload --to anonymous-ftp-master \
 /var/cache/pbuilder/result/grpc_${version}_amd64.changes
 ~~~
 
-# Package build instructions for Debian stable-backports
+# For Debian stable-backports
 
 ## Prerequisites
 ~~~
