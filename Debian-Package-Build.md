@@ -2,7 +2,7 @@
 
 First (very important), figure out which distribution you're targeting:
 * [unstable](#for-debian-unstable)
-* [stable](#for-debian-stable)
+* [stable](#for-stable-backports)
 
 # For Debian unstable
 
