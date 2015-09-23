@@ -1,8 +1,8 @@
 # Package build instructions for Debian
 
 First (very important), figure out which distribution you're targeting:
-* [[unstable|]]
-* [[stable|]]
+* [[unstable|for-debian-unstable]]
+* [[stable|for-debian-stable]]
 
 # For Debian unstable
 
