@@ -60,7 +60,10 @@ git config gitpkg.create-fake-orig 'true'
 ~~~
 ### Prepare cowbuilder
 
-`sudo cowbuilder --create --distribution jessie --basepath /var/cache/pbuilder/base-stable.cow`
+~~~
+sudo cowbuilder --create --distribution jessie \
+--basepath /var/cache/pbuilder/base-stable.cow
+~~~
 
 ## Checkout source
 ~~~
